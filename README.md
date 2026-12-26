@@ -44,7 +44,6 @@ I enjoy building projects, learning new technologies, and improving my problem-s
 | [GLA Campus Navigation](https://github.com/aditya-sharma121/gla-campus-navigation) | Campus navigation project. |
 | [Aditya Portfolio](https://github.com/aditya-sharma121/Aditya-portfolio) | My personal portfolio website. |
 | [LeetCode Solutions](https://github.com/aditya-sharma121/Leetcode-Solutions) | My collection of LeetCode solutions. |
-| [PrivyChat](https://github.com/aditya-sharma121/privacychat) | A private messaging app project. |
 
 ---
 
